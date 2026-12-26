@@ -1,0 +1,159 @@
+{
+  "clauses": [
+    {
+      "excerpt": "positive integers s(1) < ... < s(n)",
+      "id": "axes",
+      "lean_fragment": "A.card = n ∧ 0 ∉ A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "subset sums",
+      "id": "sums",
+      "lean_fragment": "A.powerset.image (fun T => ∑ x ∈ T, x)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all 2^n subset sums are distinct",
+      "id": "distinct",
+      "lean_fragment": "(cubeSums A).card = 2 ^ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for every prime p, they miss at least one residue class modulo p",
+      "id": "admissible",
+      "lean_fragment": "∀ p : ℕ, p.Prime → ∃ r < p, ∀ h ∈ cubeSums A, h % p ≠ r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "s(1) + ... + s(n)",
+      "id": "width",
+      "lean_fragment": "∑ x ∈ A, x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n <= 7",
+      "id": "range",
+      "lean_fragment": "∀ i : Fin cubeRows.length",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimizing axis set",
+      "id": "eligible",
+      "lean_fragment": "cubeAdmissible (i.val + 1) (cubeRows.get i)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimizing axis set is unique",
+      "id": "unique",
+      "lean_fragment": "A ≠ cubeRows.get i → cubeWidth (cubeRows.get i) < cubeWidth A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(2)",
+      "id": "row1",
+      "lean_fragment": "{2}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(2, 6)",
+      "id": "row2",
+      "lean_fragment": "{2, 6}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(2, 12, 18)",
+      "id": "row3",
+      "lean_fragment": "{2, 12, 18}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(10, 12, 18, 42)",
+      "id": "row4",
+      "lean_fragment": "{10, 12, 18, 42}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(20, 30, 42, 78, 132)",
+      "id": "row5",
+      "lean_fragment": "{20, 30, 42, 78, 132}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(42, 110, 156, 240, 270, 420)",
+      "id": "row6",
+      "lean_fragment": "{42, 110, 156, 240, 270, 420}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(190, 330, 462, 1020, 1092, 1890, 2808)",
+      "id": "row7",
+      "lean_fragment": "{190, 330, 462, 1020, 1092, 1890, 2808}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-63f3aca658be6cebbe593543aca278c89cf2c008",
+  "reading": {
+    "en": {
+      "contribution": "This classification rules out ties between distinct sets of axes.",
+      "credit": "Jacek Szymkowiak established the uniqueness of the seven minimizing axis sets by exhaustive search in Minimal admissible Hilbert cubes.",
+      "motivation": "A minimum diameter leaves open how many different patterns can attain it.",
+      "statement": "For $n\\ge1$ let $A$ be a set of $n$ positive integers. Write $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$. Require $|H(A)|=2^n$. Call the cube admissible if for every prime $p$ at least one residue modulo $p$ is absent from $H(A)$. Write $a(n)$ for the least diameter $\\sum_{x\\in A}x$ of such an admissible cube.\n\nFor each dimension from $1$ to $7$, the unique axis set attaining $a(n)$ is the corresponding row below.\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$",
+      "title": "Unique minimizing axes of admissible Hilbert cubes through dimension seven"
+    },
+    "zh": {
+      "contribution": "这项分类排除了不同轴集并列最优的情形。",
+      "credit": "Jacek Szymkowiak 在《Minimal admissible Hilbert cubes》中通过穷举确定了第一至第七维达到最小直径的轴集各自唯一。",
+      "motivation": "知道最小直径之后，还可以问有多少种不同的图案能达到它。",
+      "statement": "设 $n\\ge1$，$A$ 是由 $n$ 个正整数组成的集合。记 $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$，要求 $|H(A)|=2^n$。若对每个素数 $p$，$H(A)$ 至少漏掉一个模 $p$ 的剩余类，就称这个立方体可容许。记这类可容许立方体的最小直径 $\\sum_{x\\in A}x$ 为 $a(n)$。\n\n从第一维至第七维，达到 $a(n)$ 的轴集均唯一，依次如下。\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$",
+      "title": "前七维可容许希尔伯特立方体的唯一最优轴集"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-032113-E4FD-SzymkowiakUniqueAdmissibleCubeAxes",
+  "review_scope": {
+    "boundary_cases": "Sets identify all reorderings. Strict comparison is imposed only for different axis sets.",
+    "correspondence": {
+      "conclusion": "Each stated set is admissible and has strictly smaller diameter than any different admissible set in its dimension.",
+      "correspondence": "Each listed finite set is checked for admissibility before comparison with every other eligible set of the same size. The strict inequality captures both optimality and uniqueness.",
+      "definitions": "Positive dimensions, finite sets of distinct positive integer axes, distinct subset sums, and a missing residue for each prime in the admissibility test.",
+      "hypotheses": "The empty sum is $0$. Axes are distinct positive integers, listed in increasing order. A missing residue may depend on $p$.",
+      "reviewer": "site-review-qrxQ8f7kSENXFFjoiM_Y3FV6sU3ogePxNR3pwXKVTqc",
+      "scope": "Sets identify all reorderings. Strict comparison is imposed only for different axis sets.",
+      "source_statement": "For $n\\ge1$ let $A$ be a set of $n$ positive integers. Write $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$. Require $|H(A)|=2^n$. Call the cube admissible if for every prime $p$ at least one residue modulo $p$ is absent from $H(A)$. Write $a(n)$ for the least diameter $\\sum_{x\\in A}x$ of such an admissible cube.\n\nFor each dimension from $1$ to $7$, the unique axis set attaining $a(n)$ is the corresponding row below.\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$"
+    },
+    "dependencies": "Finite sets, power sets, finite sums, primality and remainders.",
+    "domains": "Positive dimensions, finite sets of distinct positive integer axes, distinct subset sums, and a missing residue for each prime in the admissibility test.",
+    "nonvacuity": "The two axes of lengths two and six give four distinct offsets that become prime after a shift of five.",
+    "preparer": "site-publication-63f3aca658be6cebbe593543aca278c89cf2c008",
+    "reviewer": "site-review-qrxQ8f7kSENXFFjoiM_Y3FV6sU3ogePxNR3pwXKVTqc",
+    "source_sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0",
+    "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jacek Szymkowiak"
+    ],
+    "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, lines three through seven, unique minimizing sets of axes.",
+    "path": "README.md",
+    "prior_credit": "Jacek Szymkowiak established the uniqueness of the seven minimizing axis sets by exhaustive search in Minimal admissible Hilbert cubes.",
+    "revision": "63f3aca658be6cebbe593543aca278c89cf2c008",
+    "sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0"
+  },
+  "source_digest": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0",
+  "sources": {
+    "README.md": {
+      "sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Powerset\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Nat.Prime.Basic\n\ndef cubeSums (A : Finset ℕ) : Finset ℕ :=\n  A.powerset.image (fun T => ∑ x ∈ T, x)\n\ndef cubeAxes (n : ℕ) (A : Finset ℕ) : Prop :=\n  A.card = n ∧ 0 ∉ A ∧ (cubeSums A).card = 2 ^ n\n\ndef cubeAdmissible (n : ℕ) (A : Finset ℕ) : Prop :=\n  cubeAxes n A ∧ ∀ p : ℕ, p.Prime → ∃ r < p, ∀ h ∈ cubeSums A, h % p ≠ r\n\ndef cubeWidth (A : Finset ℕ) : ℕ := ∑ x ∈ A, x\n\ndef cubeRows : List (Finset ℕ) :=\n  [{2}, {2, 6}, {2, 12, 18}, {10, 12, 18, 42}, {20, 30, 42, 78, 132},\n   {42, 110, 156, 240, 270, 420}, {190, 330, 462, 1020, 1092, 1890, 2808}]\n\ndef wishpool_target_prop : Prop :=\n  ∀ i : Fin cubeRows.length,\n    cubeAdmissible (i.val + 1) (cubeRows.get i) ∧\n    ∀ A : Finset ℕ, cubeAdmissible (i.val + 1) A →\n      A ≠ cubeRows.get i → cubeWidth (cubeRows.get i) < cubeWidth A\n",
+    "state": "preparing",
+    "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be"
+  },
+  "target_id": "proposition"
+}

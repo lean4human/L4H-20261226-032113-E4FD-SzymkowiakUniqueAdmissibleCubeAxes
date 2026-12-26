@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be",
-      "source": {
-        "revision": "63f3aca658be6cebbe593543aca278c89cf2c008",
-        "path": "README.md",
-        "sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0",
-        "authors": [
-          "Jacek Szymkowiak"
-        ],
-        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, lines three through seven, unique minimizing sets of axes.",
-        "prior_credit": "Jacek Szymkowiak established the uniqueness of the seven minimizing axis sets by exhaustive search in Minimal admissible Hilbert cubes."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge1$ let $A$ be a set of $n$ positive integers. Write $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$. Require $|H(A)|=2^n$. Call the cube admissible if for every prime $p$ at least one residue modulo $p$ is absent from $H(A)$. Write $a(n)$ for the least diameter $\\sum_{x\\in A}x$ of such an admissible cube.\n\nFor each dimension from $1$ to $7$, the unique axis set attaining $a(n)$ is the corresponding row below.\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$",
@@ -35,7 +23,43 @@
           "title": "前七维可容许希尔伯特立方体的唯一最优轴集",
           "value": "这项分类排除了不同轴集并列最优的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Sets identify all reorderings. Strict comparison is imposed only for different axis sets.",
+        "correspondence": {
+          "conclusion": "Each stated set is admissible and has strictly smaller diameter than any different admissible set in its dimension.",
+          "correspondence": "Each listed finite set is checked for admissibility before comparison with every other eligible set of the same size. The strict inequality captures both optimality and uniqueness.",
+          "definitions": "Positive dimensions, finite sets of distinct positive integer axes, distinct subset sums, and a missing residue for each prime in the admissibility test.",
+          "hypotheses": "The empty sum is $0$. Axes are distinct positive integers, listed in increasing order. A missing residue may depend on $p$.",
+          "reviewer": "site-review-qrxQ8f7kSENXFFjoiM_Y3FV6sU3ogePxNR3pwXKVTqc",
+          "scope": "Sets identify all reorderings. Strict comparison is imposed only for different axis sets.",
+          "source_statement": "For $n\\ge1$ let $A$ be a set of $n$ positive integers. Write $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$. Require $|H(A)|=2^n$. Call the cube admissible if for every prime $p$ at least one residue modulo $p$ is absent from $H(A)$. Write $a(n)$ for the least diameter $\\sum_{x\\in A}x$ of such an admissible cube.\n\nFor each dimension from $1$ to $7$, the unique axis set attaining $a(n)$ is the corresponding row below.\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$"
+        },
+        "dependencies": "Finite sets, power sets, finite sums, primality and remainders.",
+        "domains": "Positive dimensions, finite sets of distinct positive integer axes, distinct subset sums, and a missing residue for each prime in the admissibility test.",
+        "evidence": {
+          "audit_sha256": "241d2a3c36773644a2e1552a92306ad4e5a69003ab5343746ae5bf17a50bdb5b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7a9ecc26c9827cb20e28a6873aadf051ec3982a38f36898bb0acffedad49a914"
+        },
+        "nonvacuity": "The two axes of lengths two and six give four distinct offsets that become prime after a shift of five.",
+        "preparer": "site-publication-63f3aca658be6cebbe593543aca278c89cf2c008",
+        "reviewer": "site-review-qrxQ8f7kSENXFFjoiM_Y3FV6sU3ogePxNR3pwXKVTqc",
+        "source_sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0",
+        "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be"
+      },
+      "source": {
+        "authors": [
+          "Jacek Szymkowiak"
+        ],
+        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, lines three through seven, unique minimizing sets of axes.",
+        "path": "README.md",
+        "prior_credit": "Jacek Szymkowiak established the uniqueness of the seven minimizing axis sets by exhaustive search in Minimal admissible Hilbert cubes.",
+        "revision": "63f3aca658be6cebbe593543aca278c89cf2c008",
+        "sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0"
+      },
+      "state": "ready",
+      "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be"
     }
   }
 }
