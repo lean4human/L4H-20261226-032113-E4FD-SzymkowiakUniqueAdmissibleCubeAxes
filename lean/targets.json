@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-032113-E4FD-SzymkowiakUniqueAdmissibleCubeAxes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4fc8ed00165d74dd624d2de7a8bef1de5a43a7063a4dc2ec97dd0bab3e3939be",
+      "source": {
+        "revision": "63f3aca658be6cebbe593543aca278c89cf2c008",
+        "path": "README.md",
+        "sha256": "ca1131b7d1225a46c75feb3f25dc803952afa2b11fe69bdde994a1737ced56f0",
+        "authors": [
+          "Jacek Szymkowiak"
+        ],
+        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, lines three through seven, unique minimizing sets of axes.",
+        "prior_credit": "Jacek Szymkowiak established the uniqueness of the seven minimizing axis sets by exhaustive search in Minimal admissible Hilbert cubes."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge1$ let $A$ be a set of $n$ positive integers. Write $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$. Require $|H(A)|=2^n$. Call the cube admissible if for every prime $p$ at least one residue modulo $p$ is absent from $H(A)$. Write $a(n)$ for the least diameter $\\sum_{x\\in A}x$ of such an admissible cube.\n\nFor each dimension from $1$ to $7$, the unique axis set attaining $a(n)$ is the corresponding row below.\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$",
+          "title": "Unique minimizing axes of admissible Hilbert cubes through dimension seven",
+          "value": "This classification rules out ties between distinct sets of axes."
+        },
+        "zh": {
+          "statement": "设 $n\\ge1$，$A$ 是由 $n$ 个正整数组成的集合。记 $H(A)=\\{\\sum_{x\\in T}x:T\\subseteq A\\}$，要求 $|H(A)|=2^n$。若对每个素数 $p$，$H(A)$ 至少漏掉一个模 $p$ 的剩余类，就称这个立方体可容许。记这类可容许立方体的最小直径 $\\sum_{x\\in A}x$ 为 $a(n)$。\n\n从第一维至第七维，达到 $a(n)$ 的轴集均唯一，依次如下。\n\n$\\{2\\}$  \n$\\{2,6\\}$  \n$\\{2,12,18\\}$  \n$\\{10,12,18,42\\}$  \n$\\{20,30,42,78,132\\}$  \n$\\{42,110,156,240,270,420\\}$  \n$\\{190,330,462,1020,1092,1890,2808\\}$",
+          "title": "前七维可容许希尔伯特立方体的唯一最优轴集",
+          "value": "这项分类排除了不同轴集并列最优的情形。"
+        }
+      }
+    }
+  }
 }
